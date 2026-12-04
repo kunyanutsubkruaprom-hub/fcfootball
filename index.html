@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liverpool FC | You'll Never Walk Alone</title>
+<style>
+:root{--red:#c8102e;--dark:#171717;--gold:#f6eb61;--cream:#fffaf3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;color:#222;background:var(--cream);line-height:1.65}
+header{background:linear-gradient(120deg,#8f001e,#c8102e);color:white;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:10;box-shadow:0 3px 14px #0003}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.3rem;letter-spacing:.5px}
+.crest{width:48px;height:48px;border:2px solid white;border-radius:12px 12px 20px 20px;display:grid;place-items:center;font-weight:900;font-size:15px;line-height:1}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:700;font-size:.95rem}
+nav a:hover{color:var(--gold)}
+.hero{min-height:490px;padding:80px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#40000eeF 0%,#810019c9 55%,#81001966 100%),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:680px}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:2px}
+h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.08;margin:12px 0 18px}
+.hero p{font-size:1.15rem;max-width:580px}
+.btn{display:inline-block;background:var(--gold);color:#2b1115;text-decoration:none;padding:12px 22px;border-radius:6px;font-weight:800;margin-top:14px}
+section{padding:64px 8%}
+.section-title{text-align:center;color:var(--red);font-size:2rem;margin:0 0 12px}
+.lead{text-align:center;max-width:720px;margin:0 auto 34px;color:#555}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.about-panel{background:white;border-left:6px solid var(--red);padding:26px;border-radius:10px;box-shadow:0 8px 24px #0000000c}
+.fact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.fact{background:#fff;border-radius:10px;padding:18px;text-align:center;box-shadow:0 8px 24px #0000000c}
+.fact strong{display:block;color:var(--red);font-size:1.7rem}
+.dark-section{background:#191919;color:white}
+.dark-section .section-title{color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;color:#222;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px #0002}
+.card-top{height:145px;background:linear-gradient(135deg,#8f001e,#d51b3d);display:grid;place-items:center;color:white;font-size:2.4rem;font-weight:900}
+.card-body{padding:20px}
+.card h3{margin:0 0 8px;color:var(--red)}
+.players{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.player{background:#2a2a2a;border:1px solid #444;border-radius:10px;padding:20px;text-align:center}
+.player .number{font-size:2.2rem;color:var(--gold);font-weight:900}
+.player h3{margin:4px 0}
+.player p{margin:0;color:#ccc}
+.quote{text-align:center;background:#f5e7e9;padding:48px 8%;color:#7c001b;font-size:clamp(1.3rem,3vw,2rem);font-weight:800}
+footer{background:#111;color:#ddd;text-align:center;padding:28px 15px}
+footer strong{color:var(--gold)}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:13px}.hero{min-height:420px;padding:60px 7%}.about{grid-template-columns:1fr}.cards,.players{grid-template-columns:1fr}.fact-grid{grid-template-columns:repeat(2,1fr)}section{padding:48px 7%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="crest">LFC</div><span>LIVERPOOL FC</span></div>
+  <nav aria-label="เมนูหลัก">
+    <a href="#home">หน้าแรก</a><a href="#about">เกี่ยวกับทีม</a><a href="#history">ประวัติ</a><a href="#players">นักเตะ</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="kicker">YOU'LL NEVER WALK ALONE</div>
+      <h1>THIS IS<br>LIVERPOOL.</h1>
+      <p>ยินดีต้อนรับสู่เว็บไซต์แนะนำสโมสรฟุตบอลลิเวอร์พูล ทีมฟุตบอลที่เต็มไปด้วยประวัติศาสตร์ ความมุ่งมั่น และพลังของแฟนบอลทั่วโลก</p>
+      <a class="btn" href="#about">รู้จักลิเวอร์พูล</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">เกี่ยวกับสโมสร</h2>
+    <p class="lead">สโมสรฟุตบอลลิเวอร์พูล คือหนึ่งในสโมสรฟุตบอลที่มีชื่อเสียงและประสบความสำเร็จมากที่สุดของอังกฤษ</p>
+    <div class="about">
+      <div class="about-panel">
+        <h3 style="color:#c8102e;margin-top:0">สโมสรลิเวอร์พูล (Liverpool FC)</h3>
+        <p>ลิเวอร์พูลก่อตั้งขึ้นในปี ค.ศ. 1892 มีสนามเหย้าคือแอนฟิลด์ (Anfield) ตั้งอยู่ในเมืองลิเวอร์พูล ประเทศอังกฤษ สโมสรมีสีประจำทีมคือสีแดง และมีคำขวัญที่แฟนบอลร้องร่วมกันว่า “You'll Never Walk Alone”</p>
+        <p>สิ่งที่ทำให้ลิเวอร์พูลโดดเด่นไม่ใช่เพียงถ้วยรางวัล แต่ยังรวมถึงวัฒนธรรมของแฟนบอล ความสามัคคี และบรรยากาศอันเป็นเอกลักษณ์ในสนามแอนฟิลด์</p>
+      </div>
+      <div class="fact-grid">
+        <div class="fact"><strong>1892</strong>ปีที่ก่อตั้ง</div>
+        <div class="fact"><strong>Anfield</strong>สนามเหย้า</div>
+        <div class="fact"><strong>สีแดง</strong>สีประจำทีม</div>
+        <div class="fact"><strong>The Reds</strong>ฉายาทีม</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section" id="history">
+    <h2 class="section-title">ประวัติและความภาคภูมิใจ</h2>
+    <p class="lead" style="color:#ddd">จากจุดเริ่มต้นในเมืองลิเวอร์พูล สู่สโมสรที่มีแฟนบอลอยู่ทั่วทุกมุมโลก</p>
+    <div class="cards">
+      <article class="card"><div class="card-top">1892</div><div class="card-body"><h3>จุดเริ่มต้น</h3><p>สโมสรก่อตั้งขึ้นในปี 1892 และลงเล่นที่สนามแอนฟิลด์ ซึ่งกลายเป็นบ้านของทีมมาจนถึงปัจจุบัน</p></div></article>
+      <article class="card"><div class="card-top">ANFIELD</div><div class="card-body"><h3>สนามแห่งความทรงจำ</h3><p>แอนฟิลด์เป็นสนามที่มีบรรยากาศโดดเด่น โดยเฉพาะช่วงที่แฟนบอลร่วมกันร้องเพลง You'll Never Walk Alone</p></div></article>
+      <article class="card"><div class="card-top">YNWA</div><div class="card-body"><h3>พลังของแฟนบอล</h3><p>คำว่า You'll Never Walk Alone สื่อถึงความเป็นหนึ่งเดียวและการยืนหยัดเคียงข้างสโมสรในทุกสถานการณ์</p></div></article>
+    </div>
+  </section>
+
+  <section id="players">
+    <h2 class="section-title">นักเตะที่แฟนบอลรู้จัก</h2>
+    <p class="lead">ตัวอย่างนักฟุตบอลที่มีชื่อเสียงและเป็นที่จดจำของแฟนลิเวอร์พูล</p>
+    <div class="players">
+      <div class="player"><div class="number">11</div><h3>Mohamed Salah</h3><p>กองหน้า</p></div>
+      <div class="player"><div class="number">8</div><h3>Steven Gerrard</h3><p>อดีตกองกลางและกัปตันทีม</p></div>
+      <div class="player"><div class="number">4</div><h3>Virgil van Dijk</h3><p>กองหลัง</p></div>
+    </div>
+    <p style="text-align:center;color:#777;font-size:.9rem;margin-top:18px">หมายเหตุ: รายชื่อนี้เป็นตัวอย่างนักเตะที่มีชื่อเสียง ไม่ใช่รายชื่อผู้เล่นปัจจุบันทั้งหมด</p>
+  </section>
+  <div class="quote">“You'll Never Walk Alone”<br><span style="font-size:.85rem;font-weight:400">คุณจะไม่มีวันเดินเดียวดาย</span></div>
+</main>
+<footer><strong>LIVERPOOL FC FAN WEBSITE</strong><br>จัดทำเพื่อการศึกษา | You'll Never Walk Alone</footer>
+</body>
+</html>
